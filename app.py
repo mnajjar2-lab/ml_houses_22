@@ -15,8 +15,10 @@ st.set_page_config(
 # --------------------------------------------------
 @st.cache_resource
 def load_model():
-    return joblib.load("housing_price_model.joblib")
-
+    return joblib.load("housing_price_model1111.joblib")
+    
+    
+   
 model = load_model()
 
 # --------------------------------------------------
@@ -134,3 +136,4 @@ if st.button("💰 Predict House Value"):
     )
 
     st.caption("Prediction generated using a Random Forest model trained on California housing data.")
+
